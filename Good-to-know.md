@@ -12,3 +12,7 @@ If you try a custom font in the advanced editor and it appears to work, it is pr
 
 Popovers cannot have a completely white background as opposed to transparent. There will always be a little bit of transparency on the background.
 
+### Side panels/Profiles
+
+You can't create page anchors because it's the same code used for views. Take me to `[spot on page](#anchor)`. (Discovered by Tim Hanson)
+
