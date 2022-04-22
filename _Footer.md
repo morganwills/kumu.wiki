@@ -1,1 +1,1 @@
-[Kumu Gallery](https://kumu.io/gallery)
+[Kumu Documentation](https://docs.kumu.io/) | [Kumu Gallery](https://kumu.io/gallery)
