@@ -1,9 +1,9 @@
 This wiki is for storing useful information for using Kumu that isn't necessarily a snippet of code for the advanced editor!
 
-Pages:  
+### Pages:  
 
-[Good to know](https://github.com/morganwills/kumu/wiki/Good-to-know)  
+* [Good to know](https://github.com/morganwills/kumu/wiki/Good-to-know)  
 
-[Examples & use cases](https://github.com/morganwills/kumu/wiki/Kumu-Project-Use-Cases)
+* [Examples & use cases](https://github.com/morganwills/kumu/wiki/Kumu-Project-Use-Cases)
 
 
