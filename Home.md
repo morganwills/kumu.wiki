@@ -1,4 +1,4 @@
-This wiki is for storing useful information for using Kumu that isn't necessarily a snippet of code for the advanced editor!
+This wiki is for storing useful information for using Kumu that isn't necessarily a snippet of code for the advanced editor! Everyone should add their examples and use cases as well as things that are good to know in their respective discussion threads, while this wiki will curate the most salient.
 
 ### Pages:  
 
