@@ -16,3 +16,7 @@ Popovers cannot have a completely white background as opposed to transparent. Th
 
 You can't create page anchors because it's the same code used for views. Take me to `[spot on page](#anchor)`. (Discovered by Tim Hanson)
 
+### Virtual Elements
+
+Virtual elements are created when you use the clustering feature. Sadly, you can't add a description to these. I think a possible work around is to download the spreadsheet with virtual elements, and re-upload so that they aren't virtual anymore.
+
