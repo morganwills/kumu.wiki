@@ -4,3 +4,7 @@ This page is to keep track of general good-to-know knowledge about how Kumu work
 
 ### The trick to importing without creating duplicates
 
+### Custom fonts
+
+If you try a custom font in the advanced editor and it appears to work, it is probably because it is installed on your device or cached in your browser. They aren't supported.
+
