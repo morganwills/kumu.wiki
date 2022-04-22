@@ -1,4 +1,4 @@
-This page is to keep track of general good-to-know knowledge about how Kumu works. Feel free to add explanations or a-ha moments here. Just use h3 to establish a new section.
+This page is to keep track of general good-to-know knowledge about how Kumu works. These are searchable in the "good to know" thread in discussions, and will be summarized here.
 
 ### Understanding the difference between maps and views
 
