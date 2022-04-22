@@ -8,3 +8,7 @@ This page is to keep track of general good-to-know knowledge about how Kumu work
 
 If you try a custom font in the advanced editor and it appears to work, it is probably because it is installed on your device or cached in your browser. They aren't supported.
 
+### Popovers
+
+Popovers cannot have a completely white background as opposed to transparent. There will always be a little bit of transparency on the background.
+
